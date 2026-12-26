@@ -142,8 +142,8 @@ class FloatingBubbleWindow(QWidget):
         self.card_frame.setStyleSheet(
             """
             QFrame#CardFrame {
-                background-color: rgba(15, 23, 42, 246);
-                border: 1.5px solid rgba(56, 189, 248, 0.58);
+                background-color: rgba(15, 23, 42, 252);
+                border: 1.5px solid rgba(56, 189, 248, 0.65);
                 border-radius: 20px;
             }
             QPushButton {
@@ -272,9 +272,10 @@ class FloatingBubbleWindow(QWidget):
         example_box.setStyleSheet(
             """
             QFrame#ExampleBox {
-                background-color: rgba(30, 41, 59, 145);
-                border: 1px solid rgba(148, 163, 184, 0.16);
-                border-radius: 12px;
+                background-color: rgba(30, 41, 59, 245);
+                border: 1px solid rgba(56, 189, 248, 0.25);
+                border-left: 3px solid #38BDF8;
+                border-radius: 10px;
             }
             """
         )
@@ -403,7 +404,7 @@ class FloatingBubbleWindow(QWidget):
             f"color: #F8FAFC; font-family: 'Segoe UI', 'Inter', sans-serif; font-size: {max(13, int(round(16 * scale)))}px; font-weight: 600;"
         )
         self.card_example_label.setStyleSheet(
-            f"color: #E2E8F0; font-family: 'Segoe UI', 'Inter', sans-serif; font-size: {max(12, int(round(14 * scale)))}px; font-weight: 400; border: none; background: transparent;"
+            f"color: #FFFFFF; font-family: 'Segoe UI', 'Inter', sans-serif; font-size: {max(13, int(round(15 * scale)))}px; font-weight: 500; border: none; background: transparent;"
         )
 
         speak_sz = max(32, int(round(40 * scale)))
