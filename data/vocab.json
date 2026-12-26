@@ -1,0 +1,302 @@
+[
+  {
+    "id": "1",
+    "word": "to be honest",
+    "phonetic": "/tə bi ˈɒn.ɪst/",
+    "meaning": "thành thật mà nói (câu dẫn mở đầu)",
+    "example": "To be honest, I wasn't into working out until last year.",
+    "topic": "Lead-in",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "2",
+    "word": "generally speaking",
+    "phonetic": "/ˈdʒen.ər.əl.i ˈspiː.kɪŋ/",
+    "meaning": "nói chung là (mở đầu ý khái quát)",
+    "example": "Generally speaking, I prefer morning workouts because the gym is quiet.",
+    "topic": "Lead-in",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "3",
+    "word": "off the top of my head",
+    "phonetic": "/ɒf ðə tɒp əv maɪ hed/",
+    "meaning": "nghĩ nhanh ngay lúc này (dùng khi bị hỏi bất ngờ)",
+    "example": "Off the top of my head, I'd say discipline matters more than motivation.",
+    "topic": "Lead-in",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "4",
+    "word": "to put it simply",
+    "phonetic": "/tə pʊt ɪt ˈsɪm.pli/",
+    "meaning": "nói một cách đơn giản (dùng để tóm tắt công việc/vấn đề)",
+    "example": "To put it simply, my job is all about keeping our system running smoothly.",
+    "topic": "Lead-in",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "5",
+    "word": "it depends on the situation",
+    "phonetic": "/ɪt dɪˈpendz ɒn ðə ˌsɪtʃ.uˈeɪ.ʃən/",
+    "meaning": "tùy vào từng tình huống",
+    "example": "It depends on the situation, but I usually prefer working independently.",
+    "topic": "Lead-in",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "6",
+    "word": "hit the gym",
+    "phonetic": "/hɪt ðə dʒɪm/",
+    "meaning": "đi tập gym",
+    "example": "I usually hit the gym early in the morning before work.",
+    "topic": "Working Out",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "7",
+    "word": "stick to a routine",
+    "phonetic": "/stɪk tuː ə ruːˈtiːn/",
+    "meaning": "duy trì lịch trình đều đặn",
+    "example": "I try to stick to a routine even when I am busy.",
+    "topic": "Working Out",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "8",
+    "word": "every other day",
+    "phonetic": "/ˈev.ri ˈʌð.ər deɪ/",
+    "meaning": "cách ngày (1 ngày tập, 1 ngày nghỉ)",
+    "example": "To let my muscles recover, I work out every other day.",
+    "topic": "Working Out",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "9",
+    "word": "kick-start my body",
+    "phonetic": "/ˈkɪk.stɑːrt maɪ ˈbɒd.i/",
+    "meaning": "khởi động cơ thể, tạo đà cho ngày mới",
+    "example": "Morning exercise helps kick-start my body and keep me focused.",
+    "topic": "Working Out",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "10",
+    "word": "skip a workout",
+    "phonetic": "/skɪp ə ˈwɜːr.kaʊt/",
+    "meaning": "bỏ một buổi tập",
+    "example": "When I have to skip a workout, I do push-ups at home instead.",
+    "topic": "Working Out",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "11",
+    "word": "rely on discipline",
+    "phonetic": "/rɪˈlaɪ ɒn ˈdɪs.ə.plɪn/",
+    "meaning": "dựa vào tính kỷ luật",
+    "example": "I believe staying fit relies on discipline rather than motivation.",
+    "topic": "Working Out",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "12",
+    "word": "be in charge of",
+    "phonetic": "/bi ɪn tʃɑːrdʒ əv/",
+    "meaning": "phụ trách việc gì",
+    "example": "I'm in charge of supporting different departments with daily system errors.",
+    "topic": "Work",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "13",
+    "word": "deal with daily issues",
+    "phonetic": "/diːl wɪð ˈdeɪ.li ˈɪʃ.uːz/",
+    "meaning": "xử lý các vấn đề phát sinh hằng ngày",
+    "example": "Part of my role is to deal with daily issues on the production floor.",
+    "topic": "Work",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "14",
+    "word": "keep things running smoothly",
+    "phonetic": "/kiːp θɪŋz ˈrʌn.ɪŋ ˈsmuːð.li/",
+    "meaning": "giữ cho mọi thứ vận hành trơn tru",
+    "example": "We regularly check the database to keep things running smoothly.",
+    "topic": "Work",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "15",
+    "word": "meet tight deadlines",
+    "phonetic": "/miːt taɪt ˈded.laɪnz/",
+    "meaning": "hoàn thành đúng hạn gấp",
+    "example": "Sometimes we have to stay late to meet tight deadlines.",
+    "topic": "Work",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "16",
+    "word": "work under pressure",
+    "phonetic": "/wɜːrk ˈʌn.dər ˈpreʃ.ər/",
+    "meaning": "làm việc dưới áp lực",
+    "example": "This job has taught me how to stay calm and work under pressure.",
+    "topic": "Work",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "17",
+    "word": "hands-on experience",
+    "phonetic": "/ˌhændzˈɒn ɪkˈspɪə.ri.əns/",
+    "meaning": "kinh nghiệm thực chiến",
+    "example": "Solving real problems gives me valuable hands-on experience.",
+    "topic": "Work",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "18",
+    "word": "get stuck in heavy traffic",
+    "phonetic": "/ɡet stʌk ɪn ˈhev.i ˈtræf.ɪk/",
+    "meaning": "bị kẹt xe nặng",
+    "example": "I hate getting stuck in heavy traffic on my way home.",
+    "topic": "Daily Life",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "19",
+    "word": "feel drained",
+    "phonetic": "/fiːl dreɪnd/",
+    "meaning": "cảm thấy cạn năng lượng, kiệt sức",
+    "example": "After a ten-hour shift, I often feel completely drained.",
+    "topic": "Daily Life",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "20",
+    "word": "boost my energy",
+    "phonetic": "/buːst maɪ ˈen.ər.dʒi/",
+    "meaning": "nạp thêm năng lượng",
+    "example": "A quick workout and a cup of coffee really boost my energy.",
+    "topic": "Daily Life",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "21",
+    "word": "blow off steam",
+    "phonetic": "/bloʊ ɒf stiːm/",
+    "meaning": "xả stress, giải tỏa căng thẳng",
+    "example": "Lifting weights is my favorite way to blow off steam.",
+    "topic": "Daily Life",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "22",
+    "word": "make the most of",
+    "phonetic": "/meɪk ðə moʊst əv/",
+    "meaning": "tận dụng tối đa",
+    "example": "I try to make the most of my weekends to study languages.",
+    "topic": "Daily Life",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "23",
+    "word": "pick up a new skill",
+    "phonetic": "/pɪk ʌp ə njuː skɪl/",
+    "meaning": "học thêm một kỹ năng mới",
+    "example": "Online tutorials make it much easier to pick up a new skill.",
+    "topic": "Free Time & Tech",
+    "lang": "en-US",
+    "familiarity": 1
+  },
+  {
+    "id": "24",
+    "word": "save a lot of time",
+    "phonetic": "/seɪv ə lɒt əv taɪm/",
+    "meaning": "tiết kiệm rất nhiều thời gian",
+    "example": "Building small automation tools helps me save a lot of time.",
+    "topic": "Free Time & Tech",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "25",
+    "word": "stay up to date with",
+    "phonetic": "/steɪ ʌp tə deɪt wɪð/",
+    "meaning": "cập nhật liên tục với",
+    "example": "I watch short videos to stay up to date with new tech trends.",
+    "topic": "Free Time & Tech",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "26",
+    "word": "unwind after work",
+    "phonetic": "/ʌnˈwaɪnd ˈɑːf.tər wɜːrk/",
+    "meaning": "thư giãn, thả lỏng sau giờ làm",
+    "example": "Listening to music helps me unwind after a long day at work.",
+    "topic": "Free Time & Tech",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "27",
+    "word": "peaceful and quiet",
+    "phonetic": "/ˈpiːs.fəl ənd ˈkwaɪ.ət/",
+    "meaning": "yên bình và tĩnh lặng",
+    "example": "My hometown is quite peaceful and quiet compared to big cities.",
+    "topic": "Hometown",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "28",
+    "word": "less crowded",
+    "phonetic": "/les ˈkraʊ.dɪd/",
+    "meaning": "đỡ đông đúc hơn",
+    "example": "I like living here because the streets are much less crowded.",
+    "topic": "Hometown",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "29",
+    "word": "get around easily",
+    "phonetic": "/ɡet əˈraʊnd ˈiː.zə.li/",
+    "meaning": "di chuyển xung quanh dễ dàng",
+    "example": "With a motorbike, I can get around easily without worrying about traffic jams.",
+    "topic": "Hometown",
+    "lang": "en-US",
+    "familiarity": 0
+  },
+  {
+    "id": "30",
+    "word": "sense of community",
+    "phonetic": "/sens əv kəˈmjuː.nə.ti/",
+    "meaning": "tinh thần gắn kết cộng đồng",
+    "example": "What I love most about my neighborhood is the strong sense of community.",
+    "topic": "Hometown",
+    "lang": "en-US",
+    "familiarity": 0
+  }
+]

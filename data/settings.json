@@ -1,0 +1,11 @@
+{
+  "opacity": 1.0,
+  "rotate_interval_sec": 19,
+  "tts_speed": 1.0,
+  "tts_lang_override": "auto",
+  "snap_to_edge": true,
+  "click_through": false,
+  "auto_dim": false,
+  "pos_x": 1430,
+  "pos_y": 228
+}
